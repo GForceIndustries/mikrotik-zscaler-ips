@@ -1,4 +1,4 @@
-# Generated on Sat Nov 28 14:23:44 2026 UTC
+# Generated on Sun Nov 29 14:26:14 2026 UTC
 /ipv6 firewall address-list
 add list=zscaler-ips-ipv6 address=2400:7aa0:131b::/48
 add list=zscaler-ips-ipv6 address=2400:7aa0:131c::/48
