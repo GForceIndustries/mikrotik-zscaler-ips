@@ -1,4 +1,4 @@
-# Generated on Mon Nov 30 17:13:11 2026 UTC
+# Generated on Wed Dec  2 00:04:14 2026 UTC
 /ip firewall address-list
 add list=zscaler-ips-ipv4 address=8.25.203.0/24
 add list=zscaler-ips-ipv4 address=64.74.126.64/26
@@ -121,3 +121,5 @@ add list=zscaler-ips-ipv4 address=205.220.118.0/23
 add list=zscaler-ips-ipv4 address=213.152.228.0/24
 add list=zscaler-ips-ipv4 address=216.52.207.64/26
 add list=zscaler-ips-ipv4 address=216.218.133.192/26
+add list=zscaler-ips-ipv4 address=220.42.30.0/23
+add list=zscaler-ips-ipv4 address=220.42.32.0/23
